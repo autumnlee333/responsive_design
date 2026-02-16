@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "116497262078",
+    "project_id": "cs450responsivedesign",
+    "storage_bucket": "cs450responsivedesign.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:116497262078:android:42d52584aef99537350caf",
+        "android_client_info": {
+          "package_name": "com.example.responsive_design"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMogwHwNhSxTkpjs2iTqBK0pYeoVz0KYg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

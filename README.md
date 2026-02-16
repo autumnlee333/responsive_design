@@ -1,3 +1,23 @@
+# lab 4
+
+- fix you project so the login works - done
+- create an account screen 
+    - sign up button underneath login
+- check for errors like account already exists 
+- reset password
+- on successfull login go to a sucess screen (and not profile screen)
+- on successfull create account navigate back to login screen
+    - first and last name
+    - username
+    - password
+    - create account button 
+- add a sign out button on the success screen
+
+
+
+- not part of lab
+- add global state that all screens can access to check if we are currently logged in. If not, go to login screen and update the global state
+
 # responsive_design
 
 A new Flutter project.
